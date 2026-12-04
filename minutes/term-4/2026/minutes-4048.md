@@ -1,23 +1,21 @@
 ---
-id: "minutes-4034"
+id: "minutes-4048"
 title: "인사청문위원회 제4호(2026.10.21 수요일)"
 date: "2026-10-21"
 year: 2026
 term: 4
 committee: "G300"
-url: "https://councilrec.cheongju.go.kr/minutes/svc/web/cms/mnts/SvcMntsViewer.php?schSn=4034"
-source_sha256: "cafc297427f123356a145e8d134647cade3e382107f7a6b9b2dc40f9d3259c4d"
+url: "https://councilrec.cheongju.go.kr/minutes/svc/web/cms/mnts/SvcMntsViewer.php?schSn=4048"
+source_sha256: "5a8895d2936f7799035f8dfa0a8b4dfc99a20ebc898701ec915fbf27588d0a2f"
 ---
 
 # 인사청문위원회 제4호(2026.10.21 수요일)
 
-- 출처: https://councilrec.cheongju.go.kr/minutes/svc/web/cms/mnts/SvcMntsViewer.php?schSn=4034
+- 출처: https://councilrec.cheongju.go.kr/minutes/svc/web/cms/mnts/SvcMntsViewer.php?schSn=4048
 - 회의일: 2026-10-21
-- 수집일: 2026-11-04T07:56:09.569203+09:00
-- 원문 식별자: 4034
+- 수집일: 2026-12-04T21:48:29.884763+09:00
+- 원문 식별자: 4048
 - 의회 대수: 제4대
-
-[본 회의록은 최종교정 전 임시회의록이므로 법적 효력이 없습니다]
 
 제106회 청주시의회(2026년도제1차정례회)
 
@@ -41,7 +39,7 @@ source_sha256: "cafc297427f123356a145e8d134647cade3e382107f7a6b9b2dc40f9d3259c4d
 
 1. (재)청주시문화산업진흥재단 대표이사 후보자 인사청문 경과보고서 채택의 건
 
-## ○위원장 배성철  그러면 의사일정 제1항 (재)청주시문화산업진흥재단 대표이사 후보자 인사청문 경과보고서 채택의 건을 상정합니다. 의결정족수가 충족되지 않아 일단 정회를 하고자 합니다. 위원 여러분, 이의 없으십니까?
+## ○위원장 배성철   그러면 의사일정 제1항 (재)청주시문화산업진흥재단 대표이사 후보자 인사청문 경과보고서 채택의 건을 상정합니다. 의결정족수가 충족되지 않아 일단 정회를 하고자 합니다. 위원 여러분, 이의 없으십니까?
 
    (“없습니다.” 하는 위원 있음)
 

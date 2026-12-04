@@ -1,23 +1,21 @@
 ---
-id: "minutes-4018"
+id: "minutes-4041"
 title: "본회의 개회식(2026.10.12 월요일)"
 date: "2026-10-12"
 year: 2026
 term: 4
 committee: "A010"
-url: "https://councilrec.cheongju.go.kr/minutes/svc/web/cms/mnts/SvcMntsViewer.php?schSn=4018"
-source_sha256: "c11989465e8c04843eeed90b3921d2850c52bab68aee9692935c4927d45a04e2"
+url: "https://councilrec.cheongju.go.kr/minutes/svc/web/cms/mnts/SvcMntsViewer.php?schSn=4041"
+source_sha256: "65b05590cba711c742cd86f3daa02a91f6cbc86ac8dcf2724ae4fa6a719c4a90"
 ---
 
 # 본회의 개회식(2026.10.12 월요일)
 
-- 출처: https://councilrec.cheongju.go.kr/minutes/svc/web/cms/mnts/SvcMntsViewer.php?schSn=4018
+- 출처: https://councilrec.cheongju.go.kr/minutes/svc/web/cms/mnts/SvcMntsViewer.php?schSn=4041
 - 회의일: 2026-10-12
-- 수집일: 2026-10-21T18:08:59.626390+09:00
-- 원문 식별자: 4018
+- 수집일: 2026-12-04T21:48:29.884763+09:00
+- 원문 식별자: 4041
 - 의회 대수: 제4대
-
-[본 회의록은 최종교정 전 임시회의록이므로 법적 효력이 없습니다]
 
 제106회 청주시의회(2026년도제1차정례회)
 
@@ -45,15 +43,15 @@ source_sha256: "c11989465e8c04843eeed90b3921d2850c52bab68aee9692935c4927d45a04e2
 
 ## ○의사팀장 정해찬  의석을 정돈해 주시기 바랍니다. 지금부터 제106회 청주시의회(2026년도제1차정례회) 개회식을 시작하겠습니다. 먼저 국민의례를 하겠습니다. 자리에서 일어나 단상에 있는 국기를 향해 주시기 바랍니다.
 
-   (국기에 대한 경례)
+    (국기에 대한 경례)
 
 다음은 애국가를 제창하겠습니다. 반주에 맞춰 1절을 불러 주시기 바랍니다.
 
-   (애국가 제창)
+    (애국가 제창)
 
 이어서 순국선열과 호국영령에 대한 묵념을 올리겠습니다.
 
-   (일동 묵념)
+    (일동 묵념)
 
 자리에 앉아 주시기 바랍니다. 다음은 의장님께서 개회사를 하시겠습니다.
 
