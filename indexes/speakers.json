@@ -99,25 +99,25 @@
   },
   {
     "name": "공무원",
-    "turn_count": 782,
-    "meeting_count": 782,
+    "turn_count": 784,
+    "meeting_count": 784,
     "roles": [
       "기록",
       "출석"
     ],
     "first_date": "2022-07-01",
-    "last_date": "2026-11-25"
+    "last_date": "2026-12-02"
   },
   {
     "name": "곽현희",
-    "turn_count": 148,
-    "meeting_count": 12,
+    "turn_count": 149,
+    "meeting_count": 13,
     "roles": [
       "위원",
       "의원"
     ],
     "first_date": "2026-07-03",
-    "last_date": "2026-10-20"
+    "last_date": "2026-11-20"
   },
   {
     "name": "구창림",
@@ -2018,14 +2018,14 @@
   },
   {
     "name": "박수민",
-    "turn_count": 166,
-    "meeting_count": 11,
+    "turn_count": 167,
+    "meeting_count": 12,
     "roles": [
       "위원",
       "의원"
     ],
     "first_date": "2026-07-03",
-    "last_date": "2026-10-19"
+    "last_date": "2026-11-20"
   },
   {
     "name": "박승찬",
@@ -2466,8 +2466,8 @@
   },
   {
     "name": "배성철",
-    "turn_count": 278,
-    "meeting_count": 20,
+    "turn_count": 279,
+    "meeting_count": 21,
     "roles": [
       "위원",
       "위원장",
@@ -2476,7 +2476,7 @@
       "인사청문위원장"
     ],
     "first_date": "2026-07-03",
-    "last_date": "2026-10-23"
+    "last_date": "2026-11-20"
   },
   {
     "name": "백두흠",
@@ -2742,13 +2742,13 @@
   },
   {
     "name": "신병대",
-    "turn_count": 21,
-    "meeting_count": 15,
+    "turn_count": 22,
+    "meeting_count": 16,
     "roles": [
       "부시장"
     ],
     "first_date": "2023-02-23",
-    "last_date": "2026-08-27"
+    "last_date": "2026-12-02"
   },
   {
     "name": "신승원",
@@ -3841,15 +3841,15 @@
   },
   {
     "name": "이민영",
-    "turn_count": 106,
-    "meeting_count": 9,
+    "turn_count": 107,
+    "meeting_count": 10,
     "roles": [
       "부위원장",
       "위원",
       "의원"
     ],
     "first_date": "2026-07-03",
-    "last_date": "2026-11-25"
+    "last_date": "2026-12-02"
   },
   {
     "name": "이민주",
@@ -4319,13 +4319,13 @@
   },
   {
     "name": "이장섭",
-    "turn_count": 3,
-    "meeting_count": 3,
+    "turn_count": 4,
+    "meeting_count": 4,
     "roles": [
       "시장"
     ],
     "first_date": "2026-07-01",
-    "last_date": "2026-08-10"
+    "last_date": "2026-11-20"
   },
   {
     "name": "이재남",
@@ -4582,8 +4582,8 @@
   },
   {
     "name": "이한국",
-    "turn_count": 2629,
-    "meeting_count": 157,
+    "turn_count": 2630,
+    "meeting_count": 158,
     "roles": [
       "부위원장",
       "위원",
@@ -4592,7 +4592,7 @@
       "의회운영위원장직무대리"
     ],
     "first_date": "2022-07-06",
-    "last_date": "2026-10-13"
+    "last_date": "2026-11-20"
   },
   {
     "name": "이해성",
@@ -4776,8 +4776,8 @@
   },
   {
     "name": "임은성",
-    "turn_count": 2672,
-    "meeting_count": 134,
+    "turn_count": 2692,
+    "meeting_count": 136,
     "roles": [
       "복지교육위원장",
       "위원",
@@ -4786,7 +4786,7 @@
       "의장"
     ],
     "first_date": "2022-07-06",
-    "last_date": "2026-11-20"
+    "last_date": "2026-12-02"
   },
   {
     "name": "임은수",
@@ -5385,8 +5385,8 @@
   },
   {
     "name": "정해찬",
-    "turn_count": 170,
-    "meeting_count": 74,
+    "turn_count": 171,
+    "meeting_count": 75,
     "roles": [
       "의사팀장",
       "전문위원"
@@ -5619,14 +5619,14 @@
   },
   {
     "name": "주베라",
-    "turn_count": 115,
-    "meeting_count": 12,
+    "turn_count": 116,
+    "meeting_count": 13,
     "roles": [
       "부위원장",
       "위원"
     ],
     "first_date": "2026-07-03",
-    "last_date": "2026-10-22"
+    "last_date": "2026-11-20"
   },
   {
     "name": "주상무",
@@ -5787,8 +5787,8 @@
   },
   {
     "name": "청가",
-    "turn_count": 152,
-    "meeting_count": 152,
+    "turn_count": 153,
+    "meeting_count": 153,
     "roles": [
       "위원",
       "의원"
@@ -5820,14 +5820,14 @@
   },
   {
     "name": "최동식",
-    "turn_count": 162,
-    "meeting_count": 6,
+    "turn_count": 163,
+    "meeting_count": 7,
     "roles": [
       "위원",
       "의원"
     ],
     "first_date": "2026-08-28",
-    "last_date": "2026-10-23"
+    "last_date": "2026-11-20"
   },
   {
     "name": "최명환",
@@ -6030,14 +6030,14 @@
   },
   {
     "name": "출석",
-    "turn_count": 921,
-    "meeting_count": 921,
+    "turn_count": 923,
+    "meeting_count": 923,
     "roles": [
       "위원",
       "의원"
     ],
     "first_date": "2022-07-01",
-    "last_date": "2026-11-30"
+    "last_date": "2026-12-02"
   },
   {
     "name": "표순철",
@@ -6271,10 +6271,11 @@
   },
   {
     "name": "허희",
-    "turn_count": 180,
-    "meeting_count": 10,
+    "turn_count": 181,
+    "meeting_count": 11,
     "roles": [
-      "위원"
+      "위원",
+      "의원"
     ],
     "first_date": "2026-07-03",
     "last_date": "2026-11-25"
@@ -6322,8 +6323,8 @@
   },
   {
     "name": "홍성각",
-    "turn_count": 2067,
-    "meeting_count": 123,
+    "turn_count": 2068,
+    "meeting_count": 124,
     "roles": [
       "경제문화위원장",
       "위원",
@@ -6332,7 +6333,7 @@
       "환경위원장"
     ],
     "first_date": "2022-07-04",
-    "last_date": "2026-10-23"
+    "last_date": "2026-12-02"
   },
   {
     "name": "홍순덕",
@@ -6348,8 +6349,8 @@
   },
   {
     "name": "홍순철",
-    "turn_count": 1201,
-    "meeting_count": 131,
+    "turn_count": 1203,
+    "meeting_count": 133,
     "roles": [
       "보건환경위원장직무대리",
       "부위원장",
@@ -6360,7 +6361,7 @@
       "의회운영위원장직무대리"
     ],
     "first_date": "2022-07-06",
-    "last_date": "2026-10-23"
+    "last_date": "2026-12-02"
   },
   {
     "name": "홍연표",
