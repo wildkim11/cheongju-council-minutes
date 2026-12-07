@@ -6,15 +6,16 @@ year: 2024
 term: 3
 committee: "A010"
 url: "https://councilrec.cheongju.go.kr/minutes/svc/web/cms/mnts/SvcMntsViewer.php?schSn=3438"
-source_sha256: "598bd84c82cec35f391b6a8694ddf405531edf3d45655e0da5ce76bad001a712"
+source_sha256: "33e4b1e9552ab846e22170c26325df8a9703d7537840930b993737144f5c9986"
 ---
 
 # 본회의 제3호(2024.06.28 금요일)
 
 - 출처: https://councilrec.cheongju.go.kr/minutes/svc/web/cms/mnts/SvcMntsViewer.php?schSn=3438
 - 회의일: 2024-06-28
-- 수집일: 2026-09-12T03:26:05.164410+00:00
+- 수집일: 2026-12-07T12:30:58.239886+09:00
 - 원문 식별자: 3438
+- 의회 대수: 제3대
 
 제87회 청주시의회(2024년도제1차정례회)
 
@@ -2085,7 +2086,7 @@ o 5분자유발언
 
 이인숙
 
-## ○ 2023회계연도 세입ㆍ세출결산 승인의 건
+## ○ 2023회계연도 청주시 세입ㆍ세출결산 승인의 건
 
    투표 의원(41명)
 

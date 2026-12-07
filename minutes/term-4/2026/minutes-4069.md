@@ -6,14 +6,14 @@ year: 2026
 term: 4
 committee: "J501"
 url: "https://councilrec.cheongju.go.kr/minutes/svc/web/cms/mnts/SvcMntsViewer.php?schSn=4069"
-source_sha256: "a5f7bf81abe037a8ce96ed05784fec68fd60b5591b9a2bc6776db220e3200018"
+source_sha256: "a3aea3f775313aaae75fc851a057b6c091c8ffb9478084c9747ea761bc1ce791"
 ---
 
 # 농업정책위원회행정사무감사 [2026.11.23 월요일] ㆍ 농업정책국(농업정책과ㆍ친환경농산과ㆍ도매시장관리과), 청주시활성화재단
 
 - 출처: https://councilrec.cheongju.go.kr/minutes/svc/web/cms/mnts/SvcMntsViewer.php?schSn=4069
 - 회의일: 2026-11-23
-- 수집일: 2026-12-04T21:48:29.884763+09:00
+- 수집일: 2026-12-07T12:30:58.239886+09:00
 - 원문 식별자: 4069
 - 의회 대수: 제4대
 
@@ -259,7 +259,7 @@ source_sha256: "a5f7bf81abe037a8ce96ed05784fec68fd60b5591b9a2bc6776db220e3200018
 
    (전문위원실 직원을 향해)
 
-사진 한번 보여주시겠습니까?
+사진 한번 보여 주시겠습니까?
 
    (전면에 화면으로 자료를 제시하며)
 

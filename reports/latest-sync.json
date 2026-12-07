@@ -1,13 +1,16 @@
 {
-  "checkedAt": "2026-12-06T12:15:40.443611+09:00",
-  "mode": "incremental",
+  "checkedAt": "2026-12-07T12:30:58.239886+09:00",
+  "mode": "full",
   "collected": 926,
-  "new": [
-    "minutes-4074",
-    "minutes-4075"
+  "new": [],
+  "changed": [
+    "minutes-3438",
+    "minutes-3500",
+    "minutes-3796",
+    "minutes-4069",
+    "minutes-4073"
   ],
-  "changed": [],
-  "bodiesChecked": 7,
+  "bodiesChecked": 926,
   "provisional": 7,
   "onlyTerm": [
     "minutes-2951",
