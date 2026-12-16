@@ -99,14 +99,14 @@
   },
   {
     "name": "공무원",
-    "turn_count": 788,
-    "meeting_count": 788,
+    "turn_count": 789,
+    "meeting_count": 789,
     "roles": [
       "기록",
       "출석"
     ],
     "first_date": "2022-07-01",
-    "last_date": "2026-12-04"
+    "last_date": "2026-12-10"
   },
   {
     "name": "곽현희",
@@ -348,13 +348,13 @@
   },
   {
     "name": "김근희",
-    "turn_count": 51,
-    "meeting_count": 34,
+    "turn_count": 52,
+    "meeting_count": 35,
     "roles": [
       "전문위원"
     ],
     "first_date": "2024-03-20",
-    "last_date": "2026-12-04"
+    "last_date": "2026-12-10"
   },
   {
     "name": "김기동",
@@ -1037,13 +1037,13 @@
   },
   {
     "name": "김은교",
-    "turn_count": 127,
-    "meeting_count": 10,
+    "turn_count": 150,
+    "meeting_count": 11,
     "roles": [
       "위원"
     ],
     "first_date": "2026-07-03",
-    "last_date": "2026-12-04"
+    "last_date": "2026-12-10"
   },
   {
     "name": "김은배",
@@ -1129,14 +1129,14 @@
   },
   {
     "name": "김재년",
-    "turn_count": 860,
-    "meeting_count": 17,
+    "turn_count": 976,
+    "meeting_count": 18,
     "roles": [
       "위원",
       "의원"
     ],
     "first_date": "2026-07-03",
-    "last_date": "2026-12-04"
+    "last_date": "2026-12-10"
   },
   {
     "name": "김재형",
@@ -1218,14 +1218,14 @@
   },
   {
     "name": "김주아",
-    "turn_count": 1137,
-    "meeting_count": 25,
+    "turn_count": 1351,
+    "meeting_count": 26,
     "roles": [
       "서원구사창동장",
       "친환경농산과장"
     ],
     "first_date": "2024-04-24",
-    "last_date": "2026-12-04"
+    "last_date": "2026-12-10"
   },
   {
     "name": "김주태",
@@ -1239,14 +1239,14 @@
   },
   {
     "name": "김준석",
-    "turn_count": 2672,
-    "meeting_count": 82,
+    "turn_count": 2848,
+    "meeting_count": 83,
     "roles": [
       "위원",
       "의원"
     ],
     "first_date": "2024-04-22",
-    "last_date": "2026-12-04"
+    "last_date": "2026-12-10"
   },
   {
     "name": "김중현",
@@ -2031,15 +2031,15 @@
   },
   {
     "name": "박승찬",
-    "turn_count": 5087,
-    "meeting_count": 152,
+    "turn_count": 5125,
+    "meeting_count": 153,
     "roles": [
       "부위원장",
       "위원",
       "의원"
     ],
     "first_date": "2022-07-06",
-    "last_date": "2026-12-04"
+    "last_date": "2026-12-10"
   },
   {
     "name": "박영미",
@@ -2066,14 +2066,14 @@
   },
   {
     "name": "박용국",
-    "turn_count": 1029,
-    "meeting_count": 47,
+    "turn_count": 1039,
+    "meeting_count": 48,
     "roles": [
       "농식품유통과장",
       "농업정책국장"
     ],
     "first_date": "2023-08-29",
-    "last_date": "2026-12-04"
+    "last_date": "2026-12-10"
   },
   {
     "name": "박용규",
@@ -3515,8 +3515,8 @@
   },
   {
     "name": "유현숙",
-    "turn_count": 1092,
-    "meeting_count": 37,
+    "turn_count": 1286,
+    "meeting_count": 38,
     "roles": [
       "농식품유통과장",
       "농업정책과장",
@@ -3526,7 +3526,7 @@
       "세정과장"
     ],
     "first_date": "2023-02-15",
-    "last_date": "2026-12-04"
+    "last_date": "2026-12-10"
   },
   {
     "name": "유현주",
@@ -3602,15 +3602,15 @@
   },
   {
     "name": "윤문한",
-    "turn_count": 219,
-    "meeting_count": 17,
+    "turn_count": 262,
+    "meeting_count": 18,
     "roles": [
       "도매시장관리과",
       "도매시장관리과장",
       "청원구산업교통과장"
     ],
     "first_date": "2023-11-21",
-    "last_date": "2026-11-23"
+    "last_date": "2026-12-10"
   },
   {
     "name": "윤미용",
@@ -3853,15 +3853,15 @@
   },
   {
     "name": "이민영",
-    "turn_count": 205,
-    "meeting_count": 13,
+    "turn_count": 233,
+    "meeting_count": 14,
     "roles": [
       "부위원장",
       "위원",
       "의원"
     ],
     "first_date": "2026-07-03",
-    "last_date": "2026-12-04"
+    "last_date": "2026-12-10"
   },
   {
     "name": "이민주",
@@ -4766,6 +4766,16 @@
     "last_date": "2022-07-07"
   },
   {
+    "name": "임상윤",
+    "turn_count": 3,
+    "meeting_count": 1,
+    "roles": [
+      "농업정책국시설팀장"
+    ],
+    "first_date": "2026-12-10",
+    "last_date": "2026-12-10"
+  },
+  {
     "name": "임상현",
     "turn_count": 93,
     "meeting_count": 3,
@@ -4972,13 +4982,13 @@
   },
   {
     "name": "전문위원",
-    "turn_count": 782,
-    "meeting_count": 782,
+    "turn_count": 783,
+    "meeting_count": 783,
     "roles": [
       "출석"
     ],
     "first_date": "2022-07-06",
-    "last_date": "2026-12-04"
+    "last_date": "2026-12-10"
   },
   {
     "name": "전미옥",
@@ -5237,8 +5247,8 @@
   },
   {
     "name": "정영석",
-    "turn_count": 4768,
-    "meeting_count": 148,
+    "turn_count": 4858,
+    "meeting_count": 149,
     "roles": [
       "농업정책위원장",
       "예결특위위원장",
@@ -5248,7 +5258,7 @@
       "의원"
     ],
     "first_date": "2022-07-06",
-    "last_date": "2026-12-04"
+    "last_date": "2026-12-10"
   },
   {
     "name": "정옥주",
@@ -6042,14 +6052,14 @@
   },
   {
     "name": "출석",
-    "turn_count": 927,
-    "meeting_count": 927,
+    "turn_count": 928,
+    "meeting_count": 928,
     "roles": [
       "위원",
       "의원"
     ],
     "first_date": "2022-07-01",
-    "last_date": "2026-12-04"
+    "last_date": "2026-12-10"
   },
   {
     "name": "표순철",
@@ -6283,14 +6293,14 @@
   },
   {
     "name": "허희",
-    "turn_count": 273,
-    "meeting_count": 14,
+    "turn_count": 308,
+    "meeting_count": 15,
     "roles": [
       "위원",
       "의원"
     ],
     "first_date": "2026-07-03",
-    "last_date": "2026-12-04"
+    "last_date": "2026-12-10"
   },
   {
     "name": "현경민",
