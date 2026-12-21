@@ -6,14 +6,14 @@ year: 2026
 term: 4
 committee: "C306"
 url: "https://councilrec.cheongju.go.kr/minutes/svc/web/cms/mnts/SvcMntsViewer.php?schSn=4006"
-source_sha256: "69d2ae86f74cfc7c43382d9ff8f9e58a1c386b4f1a3d3fc24f146da93cd099f0"
+source_sha256: "7ff0dc10a08b1e5ceb29c315f391498c77fc079dab90bd0b6a72b44b08d8142c"
 ---
 
 # 경제문화위원회 제2호(2026.08.31 월요일)
 
 - 출처: https://councilrec.cheongju.go.kr/minutes/svc/web/cms/mnts/SvcMntsViewer.php?schSn=4006
 - 회의일: 2026-08-31
-- 수집일: 2026-10-21T18:08:59.626390+09:00
+- 수집일: 2026-12-21T10:17:36.647073+09:00
 - 원문 식별자: 4006
 - 의회 대수: 제4대
 
@@ -566,9 +566,13 @@ source_sha256: "69d2ae86f74cfc7c43382d9ff8f9e58a1c386b4f1a3d3fc24f146da93cd099f0
 
 (11시36분 산회)
 
-## ○출석 위원(8명)
+## ○출석 위원(7명)
 
-홍성각정무신김진석배성철변은영안광수이상조홍순철
+홍성각정무신김진석배성철변은영안광수홍순철
+
+## ○청가 위원(1명)
+
+이상조
 
 ## ○출석 전문위원
 

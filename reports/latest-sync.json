@@ -1,17 +1,19 @@
 {
-  "checkedAt": "2026-12-20T09:59:32.392424+09:00",
-  "mode": "incremental",
+  "checkedAt": "2026-12-21T10:17:36.647073+09:00",
+  "mode": "full",
   "collected": 938,
-  "new": [
-    "minutes-4082",
-    "minutes-4083",
-    "minutes-4084",
-    "minutes-4085",
-    "minutes-4086",
-    "minutes-4087"
+  "new": [],
+  "changed": [
+    "minutes-2894",
+    "minutes-3695",
+    "minutes-3964",
+    "minutes-3986",
+    "minutes-3987",
+    "minutes-4006",
+    "minutes-3989",
+    "minutes-4066"
   ],
-  "changed": [],
-  "bodiesChecked": 19,
+  "bodiesChecked": 938,
   "provisional": 19,
   "onlyTerm": [
     "minutes-2951",
