@@ -1,20 +1,33 @@
 {
-  "checkedAt": "2026-12-21T10:17:36.647073+09:00",
-  "mode": "full",
-  "collected": 938,
-  "new": [],
-  "changed": [
-    "minutes-2894",
-    "minutes-3695",
-    "minutes-3964",
-    "minutes-3986",
-    "minutes-3987",
-    "minutes-4006",
-    "minutes-3989",
-    "minutes-4066"
+  "checkedAt": "2026-12-25T11:40:56.892835+09:00",
+  "mode": "incremental",
+  "collected": 951,
+  "new": [
+    "minutes-4088",
+    "minutes-4089",
+    "minutes-4090",
+    "minutes-4091",
+    "minutes-4092",
+    "minutes-4093",
+    "minutes-4094",
+    "minutes-4095",
+    "minutes-4098",
+    "minutes-4100",
+    "minutes-4101",
+    "minutes-4102",
+    "minutes-4103"
   ],
-  "bodiesChecked": 938,
-  "provisional": 19,
+  "changed": [
+    "minutes-4074",
+    "minutes-4072",
+    "minutes-4076",
+    "minutes-4079",
+    "minutes-4082",
+    "minutes-4080",
+    "minutes-4081"
+  ],
+  "bodiesChecked": 32,
+  "provisional": 32,
   "onlyTerm": [
     "minutes-2951",
     "minutes-3315",
