@@ -86,13 +86,14 @@
   },
   {
     "name": "강현정",
-    "turn_count": 4,
-    "meeting_count": 1,
+    "turn_count": 5,
+    "meeting_count": 2,
     "roles": [
-      "상당구낭성면장"
+      "상당구낭성면장",
+      "청원구행정지원과장"
     ],
     "first_date": "2025-03-31",
-    "last_date": "2025-03-31"
+    "last_date": "2026-11-27"
   },
   {
     "name": "강호경",
@@ -119,8 +120,8 @@
   },
   {
     "name": "공무원",
-    "turn_count": 805,
-    "meeting_count": 805,
+    "turn_count": 823,
+    "meeting_count": 823,
     "roles": [
       "기록",
       "출석"
@@ -152,13 +153,13 @@
   },
   {
     "name": "권선미",
-    "turn_count": 16,
-    "meeting_count": 5,
+    "turn_count": 17,
+    "meeting_count": 6,
     "roles": [
       "서원구행정지원과장"
     ],
     "first_date": "2025-11-21",
-    "last_date": "2026-09-03"
+    "last_date": "2026-11-27"
   },
   {
     "name": "권성옥",
@@ -174,15 +175,15 @@
   },
   {
     "name": "권순영",
-    "turn_count": 481,
-    "meeting_count": 25,
+    "turn_count": 485,
+    "meeting_count": 26,
     "roles": [
       "상당구건축과장",
       "주택토지국시청사건립추진단시설팀장",
       "체육시설과장"
     ],
     "first_date": "2022-07-07",
-    "last_date": "2026-11-26"
+    "last_date": "2026-12-07"
   },
   {
     "name": "권순용",
@@ -272,6 +273,16 @@
     "last_date": "2025-04-29"
   },
   {
+    "name": "권혁희",
+    "turn_count": 26,
+    "meeting_count": 1,
+    "roles": [
+      "상당구문의면장"
+    ],
+    "first_date": "2026-11-27",
+    "last_date": "2026-11-27"
+  },
+  {
     "name": "기경희",
     "turn_count": 20,
     "meeting_count": 2,
@@ -303,14 +314,14 @@
   },
   {
     "name": "김경아",
-    "turn_count": 334,
-    "meeting_count": 8,
+    "turn_count": 341,
+    "meeting_count": 9,
     "roles": [
       "교통정책과장",
       "청주도시공사지원단장"
     ],
     "first_date": "2025-08-26",
-    "last_date": "2026-11-30"
+    "last_date": "2026-12-07"
   },
   {
     "name": "김경원",
@@ -434,8 +445,8 @@
   },
   {
     "name": "김남희",
-    "turn_count": 1458,
-    "meeting_count": 58,
+    "turn_count": 1515,
+    "meeting_count": 60,
     "roles": [
       "아동보육과장",
       "오창읍장",
@@ -444,7 +455,7 @@
       "청원구오창읍장"
     ],
     "first_date": "2022-07-07",
-    "last_date": "2025-12-16"
+    "last_date": "2026-12-04"
   },
   {
     "name": "김대규",
@@ -549,15 +560,15 @@
   },
   {
     "name": "김명영",
-    "turn_count": 603,
-    "meeting_count": 35,
+    "turn_count": 783,
+    "meeting_count": 37,
     "roles": [
       "관광과장",
       "상당구미원면장",
       "회계과장"
     ],
     "first_date": "2024-03-25",
-    "last_date": "2026-10-21"
+    "last_date": "2026-12-07"
   },
   {
     "name": "김미경",
@@ -687,8 +698,8 @@
   },
   {
     "name": "김서형",
-    "turn_count": 949,
-    "meeting_count": 51,
+    "turn_count": 1002,
+    "meeting_count": 55,
     "roles": [
       "대중교통과장",
       "상당구청장",
@@ -747,8 +758,8 @@
   },
   {
     "name": "김성수",
-    "turn_count": 573,
-    "meeting_count": 38,
+    "turn_count": 626,
+    "meeting_count": 41,
     "roles": [
       "부위원장",
       "상당구행정지원과장",
@@ -757,7 +768,7 @@
       "체육교육과장"
     ],
     "first_date": "2022-07-07",
-    "last_date": "2026-11-30"
+    "last_date": "2026-12-10"
   },
   {
     "name": "김성택",
@@ -785,14 +796,14 @@
   },
   {
     "name": "김수연",
-    "turn_count": 15,
-    "meeting_count": 5,
+    "turn_count": 16,
+    "meeting_count": 6,
     "roles": [
       "주택토지국도로명주소팀장",
       "흥덕구민원지적과장"
     ],
     "first_date": "2022-07-07",
-    "last_date": "2026-11-26"
+    "last_date": "2026-11-27"
   },
   {
     "name": "김순남",
@@ -806,13 +817,13 @@
   },
   {
     "name": "김순섭",
-    "turn_count": 83,
-    "meeting_count": 5,
+    "turn_count": 197,
+    "meeting_count": 7,
     "roles": [
       "하천방재과장"
     ],
     "first_date": "2026-02-03",
-    "last_date": "2026-09-01"
+    "last_date": "2026-12-04"
   },
   {
     "name": "김순애",
@@ -847,8 +858,8 @@
   },
   {
     "name": "김연웅",
-    "turn_count": 1778,
-    "meeting_count": 46,
+    "turn_count": 1798,
+    "meeting_count": 48,
     "roles": [
       "도시재생과장",
       "재난안전실장",
@@ -856,7 +867,7 @@
       "환경관리본부차집관로팀장"
     ],
     "first_date": "2022-07-07",
-    "last_date": "2026-10-13"
+    "last_date": "2026-12-04"
   },
   {
     "name": "김연화",
@@ -883,13 +894,13 @@
   },
   {
     "name": "김영미",
-    "turn_count": 1,
-    "meeting_count": 1,
+    "turn_count": 2,
+    "meeting_count": 2,
     "roles": [
       "청원구오창읍행정복지과장"
     ],
     "first_date": "2025-11-26",
-    "last_date": "2025-11-26"
+    "last_date": "2026-11-27"
   },
   {
     "name": "김영배",
@@ -903,15 +914,15 @@
   },
   {
     "name": "김영순",
-    "turn_count": 497,
-    "meeting_count": 45,
+    "turn_count": 499,
+    "meeting_count": 46,
     "roles": [
       "의사팀장",
       "의정팀장",
       "전문위원"
     ],
     "first_date": "2022-07-01",
-    "last_date": "2026-12-07"
+    "last_date": "2026-12-10"
   },
   {
     "name": "김영철",
@@ -980,8 +991,8 @@
   },
   {
     "name": "김완식",
-    "turn_count": 3281,
-    "meeting_count": 170,
+    "turn_count": 3499,
+    "meeting_count": 178,
     "roles": [
       "부위원장",
       "위원",
@@ -1005,26 +1016,26 @@
   },
   {
     "name": "김용성",
-    "turn_count": 643,
-    "meeting_count": 21,
+    "turn_count": 691,
+    "meeting_count": 23,
     "roles": [
       "건축디자인과장",
       "주택토지국건축경관팀장",
       "체육시설과장"
     ],
     "first_date": "2022-07-07",
-    "last_date": "2026-11-27"
+    "last_date": "2026-12-07"
   },
   {
     "name": "김용숙",
-    "turn_count": 247,
-    "meeting_count": 10,
+    "turn_count": 279,
+    "meeting_count": 11,
     "roles": [
       "대중교통과장",
       "서원구분평동장"
     ],
     "first_date": "2025-11-26",
-    "last_date": "2026-11-30"
+    "last_date": "2026-12-07"
   },
   {
     "name": "김용주",
@@ -1163,8 +1174,8 @@
   },
   {
     "name": "김재형",
-    "turn_count": 853,
-    "meeting_count": 26,
+    "turn_count": 904,
+    "meeting_count": 27,
     "roles": [
       "공원산림본부공원관리2팀장",
       "공원산림본부공원조성과장"
@@ -1221,13 +1232,13 @@
   },
   {
     "name": "김종식",
-    "turn_count": 129,
-    "meeting_count": 9,
+    "turn_count": 171,
+    "meeting_count": 11,
     "roles": [
       "위원"
     ],
     "first_date": "2026-07-03",
-    "last_date": "2026-11-30"
+    "last_date": "2026-12-10"
   },
   {
     "name": "김주란",
@@ -1293,8 +1304,8 @@
   },
   {
     "name": "김진석",
-    "turn_count": 484,
-    "meeting_count": 16,
+    "turn_count": 602,
+    "meeting_count": 18,
     "roles": [
       "위원",
       "위원장",
@@ -1306,8 +1317,8 @@
   },
   {
     "name": "김진섭",
-    "turn_count": 369,
-    "meeting_count": 56,
+    "turn_count": 370,
+    "meeting_count": 57,
     "roles": [
       "건설교통국장",
       "기반성장과장",
@@ -1316,7 +1327,7 @@
       "신성장계획과장"
     ],
     "first_date": "2022-07-07",
-    "last_date": "2026-11-30"
+    "last_date": "2026-12-07"
   },
   {
     "name": "김진수",
@@ -1332,8 +1343,8 @@
   },
   {
     "name": "김진원",
-    "turn_count": 1042,
-    "meeting_count": 53,
+    "turn_count": 1044,
+    "meeting_count": 55,
     "roles": [
       "건축디자인과장",
       "공공시설과장",
@@ -1341,12 +1352,12 @@
       "주택국장"
     ],
     "first_date": "2022-08-29",
-    "last_date": "2026-11-27"
+    "last_date": "2026-12-07"
   },
   {
     "name": "김창식",
-    "turn_count": 342,
-    "meeting_count": 24,
+    "turn_count": 358,
+    "meeting_count": 25,
     "roles": [
       "경제투자국세정팀장",
       "공공시설과장",
@@ -1356,7 +1367,7 @@
       "흥덕구건축과장"
     ],
     "first_date": "2022-07-07",
-    "last_date": "2026-11-26"
+    "last_date": "2026-12-10"
   },
   {
     "name": "김춘일",
@@ -1496,15 +1507,15 @@
   },
   {
     "name": "김훈아",
-    "turn_count": 281,
-    "meeting_count": 30,
+    "turn_count": 318,
+    "meeting_count": 31,
     "roles": [
       "상당구민원지적과장",
       "서원구세무과장",
       "세정과장"
     ],
     "first_date": "2023-02-16",
-    "last_date": "2026-12-04"
+    "last_date": "2026-12-11"
   },
   {
     "name": "김희랑",
@@ -1574,8 +1585,8 @@
   },
   {
     "name": "남일현",
-    "turn_count": 4981,
-    "meeting_count": 136,
+    "turn_count": 5341,
+    "meeting_count": 143,
     "roles": [
       "예결특위위원장",
       "예산결산특위위원장",
@@ -1622,14 +1633,14 @@
   },
   {
     "name": "노재근",
-    "turn_count": 275,
-    "meeting_count": 9,
+    "turn_count": 316,
+    "meeting_count": 10,
     "roles": [
       "공공시설과장",
       "신성장전략국재생성장팀장"
     ],
     "first_date": "2022-07-07",
-    "last_date": "2026-11-27"
+    "last_date": "2026-12-07"
   },
   {
     "name": "노재인",
@@ -1676,19 +1687,19 @@
   },
   {
     "name": "라영선",
-    "turn_count": 594,
-    "meeting_count": 20,
+    "turn_count": 596,
+    "meeting_count": 21,
     "roles": [
       "공동주택과장",
       "주택토지국공공건축2팀장"
     ],
     "first_date": "2022-07-07",
-    "last_date": "2026-11-27"
+    "last_date": "2026-12-07"
   },
   {
     "name": "류권상",
-    "turn_count": 397,
-    "meeting_count": 25,
+    "turn_count": 404,
+    "meeting_count": 26,
     "roles": [
       "도로시설과장",
       "신성장전략국재생전략팀장",
@@ -1696,30 +1707,30 @@
       "흥덕구건설과장"
     ],
     "first_date": "2022-07-07",
-    "last_date": "2026-11-30"
+    "last_date": "2026-12-07"
   },
   {
     "name": "류근식",
-    "turn_count": 361,
-    "meeting_count": 20,
+    "turn_count": 397,
+    "meeting_count": 22,
     "roles": [
       "도시계획과장",
       "상수도사업본부시설과장",
       "신성장전략국도시계획팀장"
     ],
     "first_date": "2022-07-07",
-    "last_date": "2026-11-24"
+    "last_date": "2026-12-10"
   },
   {
     "name": "류지호",
-    "turn_count": 829,
-    "meeting_count": 21,
+    "turn_count": 1020,
+    "meeting_count": 24,
     "roles": [
       "자치행정과장",
       "청년정책담당관"
     ],
     "first_date": "2025-08-26",
-    "last_date": "2026-10-13"
+    "last_date": "2026-12-07"
   },
   {
     "name": "마재광",
@@ -1924,24 +1935,24 @@
   },
   {
     "name": "박미자",
-    "turn_count": 35,
-    "meeting_count": 2,
+    "turn_count": 162,
+    "meeting_count": 4,
     "roles": [
       "대변인"
     ],
     "first_date": "2026-09-01",
-    "last_date": "2026-09-03"
+    "last_date": "2026-12-04"
   },
   {
     "name": "박병만",
-    "turn_count": 305,
-    "meeting_count": 11,
+    "turn_count": 419,
+    "meeting_count": 14,
     "roles": [
       "위원",
       "의원"
     ],
     "first_date": "2026-07-03",
-    "last_date": "2026-11-30"
+    "last_date": "2026-12-10"
   },
   {
     "name": "박병승",
@@ -2010,14 +2021,14 @@
   },
   {
     "name": "박상용",
-    "turn_count": 246,
-    "meeting_count": 3,
+    "turn_count": 253,
+    "meeting_count": 4,
     "roles": [
       "청주도시공사사장",
       "청주도시공사사장후보자"
     ],
     "first_date": "2026-10-15",
-    "last_date": "2026-12-07"
+    "last_date": "2026-12-11"
   },
   {
     "name": "박상준",
@@ -2065,15 +2076,25 @@
     "last_date": "2024-02-20"
   },
   {
+    "name": "박소연",
+    "turn_count": 15,
+    "meeting_count": 1,
+    "roles": [
+      "청주시활성화재단마을공동체TF팀장"
+    ],
+    "first_date": "2026-11-25",
+    "last_date": "2026-11-25"
+  },
+  {
     "name": "박수민",
-    "turn_count": 428,
-    "meeting_count": 17,
+    "turn_count": 548,
+    "meeting_count": 20,
     "roles": [
       "위원",
       "의원"
     ],
     "first_date": "2026-07-03",
-    "last_date": "2026-12-01"
+    "last_date": "2026-12-10"
   },
   {
     "name": "박승찬",
@@ -2089,15 +2110,15 @@
   },
   {
     "name": "박영미",
-    "turn_count": 599,
-    "meeting_count": 32,
+    "turn_count": 713,
+    "meeting_count": 34,
     "roles": [
       "상생소통담당관",
       "아동복지과장",
       "흥덕구환경위생과장"
     ],
     "first_date": "2023-11-23",
-    "last_date": "2026-09-03"
+    "last_date": "2026-12-04"
   },
   {
     "name": "박완희",
@@ -2237,14 +2258,14 @@
   },
   {
     "name": "박정상",
-    "turn_count": 5,
-    "meeting_count": 5,
+    "turn_count": 8,
+    "meeting_count": 8,
     "roles": [
       "전문위원",
       "지방시설7급"
     ],
     "first_date": "2023-11-22",
-    "last_date": "2026-10-14"
+    "last_date": "2026-12-10"
   },
   {
     "name": "박정선",
@@ -2261,19 +2282,20 @@
   },
   {
     "name": "박정숙",
-    "turn_count": 16,
-    "meeting_count": 3,
+    "turn_count": 62,
+    "meeting_count": 4,
     "roles": [
       "기록물관리팀장",
-      "청주시정연구원산업경제부장"
+      "청주시정연구원산업경제부장",
+      "청주시정연구원산업기획부장"
     ],
     "first_date": "2024-08-27",
     "last_date": "2026-12-01"
   },
   {
     "name": "박정일",
-    "turn_count": 707,
-    "meeting_count": 21,
+    "turn_count": 713,
+    "meeting_count": 22,
     "roles": [
       "농업기술센터기술보급과장",
       "농업기술센터연구개발과장"
@@ -2442,23 +2464,24 @@
   },
   {
     "name": "박현주",
-    "turn_count": 1,
-    "meeting_count": 1,
+    "turn_count": 9,
+    "meeting_count": 2,
     "roles": [
-      "경제투자국체납관리팀장"
+      "경제투자국체납관리팀장",
+      "서원구세무과장"
     ],
     "first_date": "2025-03-25",
-    "last_date": "2025-03-25"
+    "last_date": "2026-12-10"
   },
   {
     "name": "박홍구",
-    "turn_count": 116,
-    "meeting_count": 4,
+    "turn_count": 187,
+    "meeting_count": 6,
     "roles": [
       "도시개발과장"
     ],
     "first_date": "2026-08-28",
-    "last_date": "2026-11-24"
+    "last_date": "2026-12-10"
   },
   {
     "name": "반정숙",
@@ -2515,8 +2538,8 @@
   },
   {
     "name": "배성철",
-    "turn_count": 471,
-    "meeting_count": 31,
+    "turn_count": 533,
+    "meeting_count": 33,
     "roles": [
       "위원",
       "위원장",
@@ -2563,8 +2586,8 @@
   },
   {
     "name": "변은영",
-    "turn_count": 3036,
-    "meeting_count": 128,
+    "turn_count": 3280,
+    "meeting_count": 130,
     "roles": [
       "보건환경위원장",
       "위원",
@@ -2577,15 +2600,15 @@
   },
   {
     "name": "변의수",
-    "turn_count": 75,
-    "meeting_count": 7,
+    "turn_count": 77,
+    "meeting_count": 8,
     "roles": [
       "건설교통국광역도로팀장",
       "도로사업본부광역도로팀장",
       "상당구건설과장"
     ],
     "first_date": "2022-07-07",
-    "last_date": "2026-11-26"
+    "last_date": "2026-12-07"
   },
   {
     "name": "변종현",
@@ -2637,6 +2660,16 @@
     ],
     "first_date": "2026-10-13",
     "last_date": "2026-10-13"
+  },
+  {
+    "name": "성호경",
+    "turn_count": 6,
+    "meeting_count": 1,
+    "roles": [
+      "청원구내덕제2동장"
+    ],
+    "first_date": "2026-11-27",
+    "last_date": "2026-11-27"
   },
   {
     "name": "소준호",
@@ -2696,8 +2729,8 @@
   },
   {
     "name": "송병호",
-    "turn_count": 4255,
-    "meeting_count": 126,
+    "turn_count": 4784,
+    "meeting_count": 133,
     "roles": [
       "부위원장",
       "위원",
@@ -2705,7 +2738,7 @@
       "의원"
     ],
     "first_date": "2022-07-07",
-    "last_date": "2026-10-21"
+    "last_date": "2026-12-07"
   },
   {
     "name": "송은숙",
@@ -2775,8 +2808,8 @@
   },
   {
     "name": "신민수",
-    "turn_count": 4653,
-    "meeting_count": 156,
+    "turn_count": 4823,
+    "meeting_count": 159,
     "roles": [
       "도시건설위원장",
       "부위원장",
@@ -2963,8 +2996,8 @@
   },
   {
     "name": "안광수",
-    "turn_count": 86,
-    "meeting_count": 10,
+    "turn_count": 139,
+    "meeting_count": 12,
     "roles": [
       "위원"
     ],
@@ -3009,8 +3042,8 @@
   },
   {
     "name": "안용혁",
-    "turn_count": 529,
-    "meeting_count": 59,
+    "turn_count": 537,
+    "meeting_count": 63,
     "roles": [
       "건설교통국장",
       "관광과장",
@@ -3073,8 +3106,8 @@
   },
   {
     "name": "안효용",
-    "turn_count": 388,
-    "meeting_count": 26,
+    "turn_count": 414,
+    "meeting_count": 27,
     "roles": [
       "청원구오창읍생활환경과장",
       "청주랜드관리사업소장"
@@ -3138,8 +3171,8 @@
   },
   {
     "name": "연규현",
-    "turn_count": 171,
-    "meeting_count": 16,
+    "turn_count": 198,
+    "meeting_count": 17,
     "roles": [
       "청주도시공사교통사업부장",
       "청주도시공사체육사업부장",
@@ -3148,7 +3181,7 @@
       "청주시시설관리공단휴양사업부장"
     ],
     "first_date": "2022-12-14",
-    "last_date": "2026-12-07"
+    "last_date": "2026-12-11"
   },
   {
     "name": "연송자",
@@ -3219,8 +3252,8 @@
   },
   {
     "name": "염창동",
-    "turn_count": 905,
-    "meeting_count": 93,
+    "turn_count": 909,
+    "meeting_count": 95,
     "roles": [
       "재정경제국장",
       "정책기획과장",
@@ -3229,7 +3262,7 @@
       "흥덕구청장"
     ],
     "first_date": "2022-07-07",
-    "last_date": "2026-12-07"
+    "last_date": "2026-12-11"
   },
   {
     "name": "예산안",
@@ -3272,8 +3305,8 @@
   },
   {
     "name": "오동욱",
-    "turn_count": 13,
-    "meeting_count": 3,
+    "turn_count": 30,
+    "meeting_count": 4,
     "roles": [
       "흥덕구산업교통과장"
     ],
@@ -3282,14 +3315,14 @@
   },
   {
     "name": "오명근",
-    "turn_count": 22,
-    "meeting_count": 8,
+    "turn_count": 31,
+    "meeting_count": 9,
     "roles": [
       "청주시정연구원도시경영부장",
       "청주시정연구원연구본부장"
     ],
     "first_date": "2024-08-27",
-    "last_date": "2026-09-01"
+    "last_date": "2026-11-25"
   },
   {
     "name": "오민향",
@@ -3357,8 +3390,8 @@
   },
   {
     "name": "오현진",
-    "turn_count": 443,
-    "meeting_count": 24,
+    "turn_count": 452,
+    "meeting_count": 25,
     "roles": [
       "균형건설과장",
       "도시계획과장",
@@ -3366,7 +3399,7 @@
       "하천방재과장"
     ],
     "first_date": "2022-07-07",
-    "last_date": "2026-11-30"
+    "last_date": "2026-12-07"
   },
   {
     "name": "오홍균",
@@ -3404,25 +3437,25 @@
   },
   {
     "name": "원광희",
-    "turn_count": 224,
-    "meeting_count": 13,
+    "turn_count": 250,
+    "meeting_count": 14,
     "roles": [
       "청주시정연구원장"
     ],
     "first_date": "2023-10-25",
-    "last_date": "2026-09-01"
+    "last_date": "2026-11-25"
   },
   {
     "name": "원금란",
-    "turn_count": 247,
-    "meeting_count": 20,
+    "turn_count": 311,
+    "meeting_count": 21,
     "roles": [
       "경제교통국교통정책팀장",
       "문화유산과장",
       "서원구행정지원과장"
     ],
     "first_date": "2022-07-07",
-    "last_date": "2026-12-07"
+    "last_date": "2026-12-11"
   },
   {
     "name": "원미라",
@@ -3460,8 +3493,8 @@
   },
   {
     "name": "유서기",
-    "turn_count": 921,
-    "meeting_count": 49,
+    "turn_count": 949,
+    "meeting_count": 52,
     "roles": [
       "공원산림본부장",
       "도시국장",
@@ -3472,12 +3505,12 @@
       "환경관리본부환경정책과장"
     ],
     "first_date": "2022-07-07",
-    "last_date": "2026-11-24"
+    "last_date": "2026-12-10"
   },
   {
     "name": "유성환",
-    "turn_count": 183,
-    "meeting_count": 20,
+    "turn_count": 189,
+    "meeting_count": 21,
     "roles": [
       "청주도시공사감사안전실장",
       "청주시시설관리공단감사실장",
@@ -3485,7 +3518,7 @@
       "청주시시설관리공단경영기획부장"
     ],
     "first_date": "2022-12-14",
-    "last_date": "2026-08-28"
+    "last_date": "2026-12-11"
   },
   {
     "name": "유영수",
@@ -3575,8 +3608,8 @@
   },
   {
     "name": "유현숙",
-    "turn_count": 1286,
-    "meeting_count": 38,
+    "turn_count": 1307,
+    "meeting_count": 39,
     "roles": [
       "농식품유통과장",
       "농업정책과장",
@@ -3695,25 +3728,25 @@
   },
   {
     "name": "윤종근",
-    "turn_count": 36,
-    "meeting_count": 3,
+    "turn_count": 61,
+    "meeting_count": 4,
     "roles": [
       "청주도시공사개발사업부장"
     ],
     "first_date": "2026-01-29",
-    "last_date": "2026-12-07"
+    "last_date": "2026-12-11"
   },
   {
     "name": "윤종용",
-    "turn_count": 270,
-    "meeting_count": 21,
+    "turn_count": 288,
+    "meeting_count": 22,
     "roles": [
       "청주도시공사환경사업부장",
       "청주시시설관리공단재난안전센터장",
       "청주시시설관리공단환경사업부장"
     ],
     "first_date": "2023-02-15",
-    "last_date": "2026-11-23"
+    "last_date": "2026-12-11"
   },
   {
     "name": "윤종필",
@@ -3727,18 +3760,18 @@
   },
   {
     "name": "윤주철",
-    "turn_count": 50,
-    "meeting_count": 31,
+    "turn_count": 53,
+    "meeting_count": 33,
     "roles": [
       "전문위원"
     ],
     "first_date": "2024-02-26",
-    "last_date": "2026-10-13"
+    "last_date": "2026-12-07"
   },
   {
     "name": "윤충한",
-    "turn_count": 249,
-    "meeting_count": 18,
+    "turn_count": 313,
+    "meeting_count": 19,
     "roles": [
       "경제교통국기업지원팀장",
       "대변인",
@@ -3748,7 +3781,7 @@
       "투자유치단장"
     ],
     "first_date": "2022-07-07",
-    "last_date": "2026-12-07"
+    "last_date": "2026-12-10"
   },
   {
     "name": "윤혜정",
@@ -3772,24 +3805,25 @@
   },
   {
     "name": "이경란",
-    "turn_count": 238,
-    "meeting_count": 27,
+    "turn_count": 276,
+    "meeting_count": 28,
     "roles": [
+      "기록원장",
       "청주기록원장"
     ],
     "first_date": "2022-07-07",
-    "last_date": "2026-09-01"
+    "last_date": "2026-11-26"
   },
   {
     "name": "이경은",
-    "turn_count": 494,
-    "meeting_count": 25,
+    "turn_count": 566,
+    "meeting_count": 26,
     "roles": [
       "기업지원과장",
       "청원구내수읍장"
     ],
     "first_date": "2024-12-13",
-    "last_date": "2026-12-07"
+    "last_date": "2026-12-10"
   },
   {
     "name": "이관영",
@@ -3803,8 +3837,8 @@
   },
   {
     "name": "이광복",
-    "turn_count": 312,
-    "meeting_count": 25,
+    "turn_count": 315,
+    "meeting_count": 26,
     "roles": [
       "청주도시공사사업운영본부장",
       "청주시시설관리공단경영기획부장",
@@ -3812,19 +3846,19 @@
       "청주시시설관리공단체육사업부장"
     ],
     "first_date": "2022-08-31",
-    "last_date": "2026-12-07"
+    "last_date": "2026-12-11"
   },
   {
     "name": "이규황",
-    "turn_count": 583,
-    "meeting_count": 36,
+    "turn_count": 590,
+    "meeting_count": 37,
     "roles": [
       "인사담당관",
       "청주시정연구원경영지원실장",
       "행정지원과장"
     ],
     "first_date": "2022-07-07",
-    "last_date": "2026-09-01"
+    "last_date": "2026-11-25"
   },
   {
     "name": "이근복",
@@ -3868,13 +3902,23 @@
   },
   {
     "name": "이동준",
-    "turn_count": 201,
-    "meeting_count": 24,
+    "turn_count": 213,
+    "meeting_count": 25,
     "roles": [
       "상당구산업교통과장"
     ],
     "first_date": "2024-02-21",
     "last_date": "2026-12-11"
+  },
+  {
+    "name": "이명희",
+    "turn_count": 8,
+    "meeting_count": 1,
+    "roles": [
+      "서원구관리팀장"
+    ],
+    "first_date": "2026-12-07",
+    "last_date": "2026-12-07"
   },
   {
     "name": "이미라",
@@ -3888,15 +3932,15 @@
   },
   {
     "name": "이미영",
-    "turn_count": 179,
-    "meeting_count": 25,
+    "turn_count": 243,
+    "meeting_count": 27,
     "roles": [
       "도서관평생학습본부오창호수도서관장",
       "민원과장",
       "서원구민원지적과장"
     ],
     "first_date": "2022-07-07",
-    "last_date": "2026-09-03"
+    "last_date": "2026-12-04"
   },
   {
     "name": "이민수",
@@ -4004,15 +4048,15 @@
   },
   {
     "name": "이상범",
-    "turn_count": 714,
-    "meeting_count": 23,
+    "turn_count": 941,
+    "meeting_count": 27,
     "roles": [
       "기반성장과장",
       "도시개발과장",
       "도시재생과장"
     ],
     "first_date": "2024-02-21",
-    "last_date": "2026-11-24"
+    "last_date": "2026-12-10"
   },
   {
     "name": "이상봉",
@@ -4047,8 +4091,8 @@
   },
   {
     "name": "이상조",
-    "turn_count": 3069,
-    "meeting_count": 131,
+    "turn_count": 3268,
+    "meeting_count": 133,
     "roles": [
       "경제문화위원장직무대리",
       "부위원장",
@@ -4072,8 +4116,8 @@
   },
   {
     "name": "이상희",
-    "turn_count": 831,
-    "meeting_count": 67,
+    "turn_count": 850,
+    "meeting_count": 71,
     "roles": [
       "경제투자국장",
       "서원구청장",
@@ -4107,14 +4151,14 @@
   },
   {
     "name": "이선형",
-    "turn_count": 3,
-    "meeting_count": 2,
+    "turn_count": 4,
+    "meeting_count": 3,
     "roles": [
       "도로사업본부건설기획팀장",
       "청원구민원지적과장"
     ],
     "first_date": "2022-07-07",
-    "last_date": "2026-11-26"
+    "last_date": "2026-11-27"
   },
   {
     "name": "이성규",
@@ -4129,8 +4173,8 @@
   },
   {
     "name": "이순복",
-    "turn_count": 237,
-    "meeting_count": 22,
+    "turn_count": 281,
+    "meeting_count": 23,
     "roles": [
       "미래산업과장",
       "상당구용암제2동장",
@@ -4138,7 +4182,7 @@
       "예산과장"
     ],
     "first_date": "2023-11-28",
-    "last_date": "2026-12-04"
+    "last_date": "2026-12-11"
   },
   {
     "name": "이순희",
@@ -4173,15 +4217,15 @@
   },
   {
     "name": "이연숙",
-    "turn_count": 393,
-    "meeting_count": 18,
+    "turn_count": 458,
+    "meeting_count": 21,
     "roles": [
       "부위원장",
       "위원",
       "의원"
     ],
     "first_date": "2026-07-03",
-    "last_date": "2026-12-09"
+    "last_date": "2026-12-10"
   },
   {
     "name": "이연우",
@@ -4436,13 +4480,13 @@
   },
   {
     "name": "이재천",
-    "turn_count": 229,
-    "meeting_count": 11,
+    "turn_count": 376,
+    "meeting_count": 13,
     "roles": [
       "감사관"
     ],
     "first_date": "2025-03-28",
-    "last_date": "2026-10-13"
+    "last_date": "2026-12-04"
   },
   {
     "name": "이재철",
@@ -4457,31 +4501,31 @@
   },
   {
     "name": "이정미",
-    "turn_count": 331,
-    "meeting_count": 17,
+    "turn_count": 488,
+    "meeting_count": 19,
     "roles": [
       "정책기획과장",
       "청주시정연구원경영지원부장",
       "체육교육과장"
     ],
     "first_date": "2024-11-22",
-    "last_date": "2026-10-13"
+    "last_date": "2026-12-04"
   },
   {
     "name": "이정우",
-    "turn_count": 4,
-    "meeting_count": 2,
+    "turn_count": 8,
+    "meeting_count": 3,
     "roles": [
       "경제투자국세정팀장",
       "흥덕구세무과장"
     ],
     "first_date": "2025-03-25",
-    "last_date": "2025-11-21"
+    "last_date": "2026-12-10"
   },
   {
     "name": "이정희",
-    "turn_count": 46,
-    "meeting_count": 16,
+    "turn_count": 50,
+    "meeting_count": 17,
     "roles": [
       "전문위원",
       "청원구산업교통과장"
@@ -4547,13 +4591,13 @@
   },
   {
     "name": "이준석",
-    "turn_count": 1,
-    "meeting_count": 1,
+    "turn_count": 2,
+    "meeting_count": 2,
     "roles": [
       "청원구오창읍생활환경과장"
     ],
     "first_date": "2025-11-26",
-    "last_date": "2025-11-26"
+    "last_date": "2026-11-27"
   },
   {
     "name": "이준우",
@@ -4644,6 +4688,16 @@
     "last_date": "2025-11-21"
   },
   {
+    "name": "이태윤",
+    "turn_count": 2,
+    "meeting_count": 1,
+    "roles": [
+      "상당구용암제1동장"
+    ],
+    "first_date": "2026-11-27",
+    "last_date": "2026-11-27"
+  },
+  {
     "name": "이태호",
     "turn_count": 18,
     "meeting_count": 3,
@@ -4713,8 +4767,8 @@
   },
   {
     "name": "이현숙",
-    "turn_count": 522,
-    "meeting_count": 20,
+    "turn_count": 702,
+    "meeting_count": 22,
     "roles": [
       "관광과장",
       "도서관평생학습본부청주오창호수도서관사서팀장",
@@ -4722,7 +4776,7 @@
       "청원구행정지원과장"
     ],
     "first_date": "2023-06-21",
-    "last_date": "2026-12-07"
+    "last_date": "2026-12-11"
   },
   {
     "name": "이현정",
@@ -4736,15 +4790,15 @@
   },
   {
     "name": "이형성",
-    "turn_count": 366,
-    "meeting_count": 13,
+    "turn_count": 372,
+    "meeting_count": 15,
     "roles": [
       "대중교통과장",
       "복지국복지정책팀장",
       "흥덕구행정지원과장"
     ],
     "first_date": "2022-07-07",
-    "last_date": "2026-11-23"
+    "last_date": "2026-12-10"
   },
   {
     "name": "이혜진",
@@ -4874,15 +4928,15 @@
   },
   {
     "name": "임은수",
-    "turn_count": 391,
-    "meeting_count": 22,
+    "turn_count": 396,
+    "meeting_count": 24,
     "roles": [
       "상생소통담당관",
       "서원구민원지적과장",
       "서원구주민복지과장"
     ],
     "first_date": "2023-02-17",
-    "last_date": "2026-11-26"
+    "last_date": "2026-12-07"
   },
   {
     "name": "임정수",
@@ -4954,8 +5008,8 @@
   },
   {
     "name": "장미년",
-    "turn_count": 880,
-    "meeting_count": 67,
+    "turn_count": 890,
+    "meeting_count": 71,
     "roles": [
       "예산과장",
       "회계과장",
@@ -5045,8 +5099,8 @@
   },
   {
     "name": "전문위원",
-    "turn_count": 801,
-    "meeting_count": 801,
+    "turn_count": 821,
+    "meeting_count": 821,
     "roles": [
       "출석"
     ],
@@ -5126,14 +5180,14 @@
   },
   {
     "name": "전태웅",
-    "turn_count": 367,
-    "meeting_count": 27,
+    "turn_count": 396,
+    "meeting_count": 29,
     "roles": [
       "지적정보과장",
       "청원구민원지적과장"
     ],
     "first_date": "2022-08-30",
-    "last_date": "2026-11-24"
+    "last_date": "2026-12-10"
   },
   {
     "name": "전현숙",
@@ -5198,8 +5252,8 @@
   },
   {
     "name": "정무신",
-    "turn_count": 322,
-    "meeting_count": 17,
+    "turn_count": 396,
+    "meeting_count": 19,
     "roles": [
       "부위원장",
       "위원"
@@ -5241,8 +5295,8 @@
   },
   {
     "name": "정상미",
-    "turn_count": 624,
-    "meeting_count": 59,
+    "turn_count": 631,
+    "meeting_count": 60,
     "roles": [
       "농업정책과장",
       "문화체육관광국장",
@@ -5264,8 +5318,8 @@
   },
   {
     "name": "정소영",
-    "turn_count": 67,
-    "meeting_count": 13,
+    "turn_count": 68,
+    "meeting_count": 14,
     "roles": [
       "서원구산업교통과장",
       "신성장전략국신성장행정팀장"
@@ -5285,8 +5339,8 @@
   },
   {
     "name": "정연숙",
-    "turn_count": 3480,
-    "meeting_count": 131,
+    "turn_count": 4009,
+    "meeting_count": 140,
     "roles": [
       "부위원장",
       "위원",
@@ -5521,14 +5575,14 @@
   },
   {
     "name": "조남호",
-    "turn_count": 1178,
-    "meeting_count": 47,
+    "turn_count": 1341,
+    "meeting_count": 48,
     "roles": [
       "문예운영과장",
       "문화예술과장"
     ],
     "first_date": "2023-02-16",
-    "last_date": "2026-12-07"
+    "last_date": "2026-12-11"
   },
   {
     "name": "조만동",
@@ -5544,8 +5598,8 @@
   },
   {
     "name": "조민숙",
-    "turn_count": 556,
-    "meeting_count": 35,
+    "turn_count": 704,
+    "meeting_count": 37,
     "roles": [
       "미래산업과장",
       "신성장산업과장",
@@ -5553,7 +5607,7 @@
       "환경관리본부환경정책과장"
     ],
     "first_date": "2024-02-21",
-    "last_date": "2026-10-13"
+    "last_date": "2026-12-04"
   },
   {
     "name": "조민호",
@@ -5693,15 +5747,15 @@
   },
   {
     "name": "조현순",
-    "turn_count": 980,
-    "meeting_count": 31,
+    "turn_count": 986,
+    "meeting_count": 33,
     "roles": [
       "상당구민원지적과장",
       "자치행정과장",
       "청년정책담당관"
     ],
     "first_date": "2024-08-27",
-    "last_date": "2026-11-26"
+    "last_date": "2026-12-04"
   },
   {
     "name": "주베라",
@@ -5790,8 +5844,8 @@
   },
   {
     "name": "차영호",
-    "turn_count": 577,
-    "meeting_count": 90,
+    "turn_count": 622,
+    "meeting_count": 94,
     "roles": [
       "기획행정실장",
       "문화체육관광국장",
@@ -5799,7 +5853,7 @@
       "청주고인쇄박물관장"
     ],
     "first_date": "2023-02-20",
-    "last_date": "2026-10-21"
+    "last_date": "2026-12-07"
   },
   {
     "name": "차재혁",
@@ -5813,8 +5867,8 @@
   },
   {
     "name": "참석자",
-    "turn_count": 122,
-    "meeting_count": 122,
+    "turn_count": 124,
+    "meeting_count": 124,
     "roles": [
       "기타"
     ],
@@ -5833,14 +5887,14 @@
   },
   {
     "name": "채승욱",
-    "turn_count": 35,
-    "meeting_count": 3,
+    "turn_count": 42,
+    "meeting_count": 4,
     "roles": [
       "농업정책국운영팀장",
       "흥덕구강내면장"
     ],
     "first_date": "2022-08-30",
-    "last_date": "2025-11-26"
+    "last_date": "2026-11-27"
   },
   {
     "name": "채희삼",
@@ -5874,8 +5928,8 @@
   },
   {
     "name": "청가",
-    "turn_count": 157,
-    "meeting_count": 157,
+    "turn_count": 159,
+    "meeting_count": 159,
     "roles": [
       "위원",
       "의원"
@@ -5907,8 +5961,8 @@
   },
   {
     "name": "최동식",
-    "turn_count": 164,
-    "meeting_count": 8,
+    "turn_count": 165,
+    "meeting_count": 9,
     "roles": [
       "위원",
       "의원"
@@ -5939,18 +5993,18 @@
   },
   {
     "name": "최서진",
-    "turn_count": 33,
-    "meeting_count": 7,
+    "turn_count": 96,
+    "meeting_count": 11,
     "roles": [
       "위원"
     ],
     "first_date": "2026-07-03",
-    "last_date": "2026-10-19"
+    "last_date": "2026-12-07"
   },
   {
     "name": "최석렬",
-    "turn_count": 342,
-    "meeting_count": 26,
+    "turn_count": 387,
+    "meeting_count": 27,
     "roles": [
       "청주도시공사경영기획부장",
       "청주시시설관리공단경영기획부장",
@@ -5959,7 +6013,7 @@
       "청주시시설관리공단이동지원센터장"
     ],
     "first_date": "2022-11-23",
-    "last_date": "2026-11-23"
+    "last_date": "2026-12-11"
   },
   {
     "name": "최성대",
@@ -6015,14 +6069,14 @@
   },
   {
     "name": "최원근",
-    "turn_count": 1565,
-    "meeting_count": 53,
+    "turn_count": 1606,
+    "meeting_count": 54,
     "roles": [
       "경제일자리과장",
       "안전정책과장"
     ],
     "first_date": "2023-08-30",
-    "last_date": "2026-12-04"
+    "last_date": "2026-12-10"
   },
   {
     "name": "최은희",
@@ -6037,14 +6091,14 @@
   },
   {
     "name": "최익수",
-    "turn_count": 340,
-    "meeting_count": 12,
+    "turn_count": 708,
+    "meeting_count": 19,
     "roles": [
       "위원",
       "의원"
     ],
     "first_date": "2026-07-03",
-    "last_date": "2026-10-21"
+    "last_date": "2026-12-07"
   },
   {
     "name": "최재호",
@@ -6096,8 +6150,8 @@
   },
   {
     "name": "최진아",
-    "turn_count": 266,
-    "meeting_count": 14,
+    "turn_count": 779,
+    "meeting_count": 21,
     "roles": [
       "위원",
       "의원"
@@ -6117,8 +6171,8 @@
   },
   {
     "name": "출석",
-    "turn_count": 948,
-    "meeting_count": 948,
+    "turn_count": 968,
+    "meeting_count": 968,
     "roles": [
       "위원",
       "의원"
@@ -6148,13 +6202,13 @@
   },
   {
     "name": "풍수련",
-    "turn_count": 117,
-    "meeting_count": 4,
+    "turn_count": 235,
+    "meeting_count": 6,
     "roles": [
       "정보통신과장"
     ],
     "first_date": "2026-09-01",
-    "last_date": "2026-10-13"
+    "last_date": "2026-12-04"
   },
   {
     "name": "풍연숙",
@@ -6249,14 +6303,14 @@
   },
   {
     "name": "한용진",
-    "turn_count": 587,
-    "meeting_count": 19,
+    "turn_count": 729,
+    "meeting_count": 22,
     "roles": [
       "위원",
       "의원"
     ],
     "first_date": "2026-07-03",
-    "last_date": "2026-12-01"
+    "last_date": "2026-12-10"
   },
   {
     "name": "한은영",
@@ -6411,8 +6465,8 @@
   },
   {
     "name": "홍성각",
-    "turn_count": 2435,
-    "meeting_count": 135,
+    "turn_count": 2584,
+    "meeting_count": 137,
     "roles": [
       "경제문화위원장",
       "위원",
@@ -6437,8 +6491,8 @@
   },
   {
     "name": "홍순철",
-    "turn_count": 1375,
-    "meeting_count": 141,
+    "turn_count": 1443,
+    "meeting_count": 143,
     "roles": [
       "보건환경위원장직무대리",
       "부위원장",
@@ -6486,15 +6540,16 @@
   },
   {
     "name": "홍찬용",
-    "turn_count": 76,
-    "meeting_count": 10,
+    "turn_count": 164,
+    "meeting_count": 12,
     "roles": [
       "도로사업본부녹색도로관리팀장",
       "상수도사업본부시설과장",
+      "재난대응과장",
       "흥덕구건설과장"
     ],
     "first_date": "2022-12-13",
-    "last_date": "2026-08-31"
+    "last_date": "2026-12-04"
   },
   {
     "name": "홍현철",
@@ -6531,25 +6586,25 @@
   },
   {
     "name": "황명숙",
-    "turn_count": 30,
-    "meeting_count": 6,
+    "turn_count": 73,
+    "meeting_count": 8,
     "roles": [
       "상당구행정지원과장",
       "주택토지국주택정책팀장"
     ],
     "first_date": "2022-07-07",
-    "last_date": "2026-12-07"
+    "last_date": "2026-12-10"
   },
   {
     "name": "황승서",
-    "turn_count": 103,
-    "meeting_count": 5,
+    "turn_count": 329,
+    "meeting_count": 7,
     "roles": [
       "안전정책과장",
       "환경관리본부자원정책팀장"
     ],
     "first_date": "2023-03-23",
-    "last_date": "2026-10-13"
+    "last_date": "2026-12-04"
   },
   {
     "name": "황종대",
@@ -6561,6 +6616,16 @@
     ],
     "first_date": "2024-10-25",
     "last_date": "2026-10-14"
+  },
+  {
+    "name": "황홍식",
+    "turn_count": 15,
+    "meeting_count": 1,
+    "roles": [
+      "흥덕구오송읍장"
+    ],
+    "first_date": "2026-11-27",
+    "last_date": "2026-11-27"
   },
   {
     "name": "후보자",
