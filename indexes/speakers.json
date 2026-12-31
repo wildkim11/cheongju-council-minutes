@@ -120,8 +120,8 @@
   },
   {
     "name": "공무원",
-    "turn_count": 823,
-    "meeting_count": 823,
+    "turn_count": 825,
+    "meeting_count": 825,
     "roles": [
       "기록",
       "출석"
@@ -991,8 +991,8 @@
   },
   {
     "name": "김완식",
-    "turn_count": 3499,
-    "meeting_count": 178,
+    "turn_count": 3528,
+    "meeting_count": 179,
     "roles": [
       "부위원장",
       "위원",
@@ -1585,8 +1585,8 @@
   },
   {
     "name": "남일현",
-    "turn_count": 5341,
-    "meeting_count": 143,
+    "turn_count": 5389,
+    "meeting_count": 144,
     "roles": [
       "예결특위위원장",
       "예산결산특위위원장",
@@ -1935,13 +1935,13 @@
   },
   {
     "name": "박미자",
-    "turn_count": 162,
-    "meeting_count": 4,
+    "turn_count": 280,
+    "meeting_count": 5,
     "roles": [
       "대변인"
     ],
     "first_date": "2026-09-01",
-    "last_date": "2026-12-04"
+    "last_date": "2026-12-10"
   },
   {
     "name": "박병만",
@@ -2110,15 +2110,15 @@
   },
   {
     "name": "박영미",
-    "turn_count": 713,
-    "meeting_count": 34,
+    "turn_count": 784,
+    "meeting_count": 35,
     "roles": [
       "상생소통담당관",
       "아동복지과장",
       "흥덕구환경위생과장"
     ],
     "first_date": "2023-11-23",
-    "last_date": "2026-12-04"
+    "last_date": "2026-12-10"
   },
   {
     "name": "박완희",
@@ -2729,8 +2729,8 @@
   },
   {
     "name": "송병호",
-    "turn_count": 4784,
-    "meeting_count": 133,
+    "turn_count": 4884,
+    "meeting_count": 134,
     "roles": [
       "부위원장",
       "위원",
@@ -2738,7 +2738,7 @@
       "의원"
     ],
     "first_date": "2022-07-07",
-    "last_date": "2026-12-07"
+    "last_date": "2026-12-10"
   },
   {
     "name": "송은숙",
@@ -3760,13 +3760,13 @@
   },
   {
     "name": "윤주철",
-    "turn_count": 53,
-    "meeting_count": 33,
+    "turn_count": 54,
+    "meeting_count": 34,
     "roles": [
       "전문위원"
     ],
     "first_date": "2024-02-26",
-    "last_date": "2026-12-07"
+    "last_date": "2026-12-10"
   },
   {
     "name": "윤충한",
@@ -3872,13 +3872,14 @@
   },
   {
     "name": "이길주",
-    "turn_count": 1,
-    "meeting_count": 1,
+    "turn_count": 2,
+    "meeting_count": 2,
     "roles": [
-      "기획행정실의회법무팀장"
+      "기획행정실의회법무팀장",
+      "대변인홍보기획팀장"
     ],
     "first_date": "2025-02-20",
-    "last_date": "2025-02-20"
+    "last_date": "2026-12-10"
   },
   {
     "name": "이대희",
@@ -4480,13 +4481,13 @@
   },
   {
     "name": "이재천",
-    "turn_count": 376,
-    "meeting_count": 13,
+    "turn_count": 451,
+    "meeting_count": 14,
     "roles": [
       "감사관"
     ],
     "first_date": "2025-03-28",
-    "last_date": "2026-12-04"
+    "last_date": "2026-12-10"
   },
   {
     "name": "이재철",
@@ -5099,8 +5100,8 @@
   },
   {
     "name": "전문위원",
-    "turn_count": 821,
-    "meeting_count": 821,
+    "turn_count": 823,
+    "meeting_count": 823,
     "roles": [
       "출석"
     ],
@@ -5339,8 +5340,8 @@
   },
   {
     "name": "정연숙",
-    "turn_count": 4009,
-    "meeting_count": 140,
+    "turn_count": 4074,
+    "meeting_count": 141,
     "roles": [
       "부위원장",
       "위원",
@@ -5598,8 +5599,8 @@
   },
   {
     "name": "조민숙",
-    "turn_count": 704,
-    "meeting_count": 37,
+    "turn_count": 782,
+    "meeting_count": 38,
     "roles": [
       "미래산업과장",
       "신성장산업과장",
@@ -5607,7 +5608,7 @@
       "환경관리본부환경정책과장"
     ],
     "first_date": "2024-02-21",
-    "last_date": "2026-12-04"
+    "last_date": "2026-12-10"
   },
   {
     "name": "조민호",
@@ -5928,8 +5929,8 @@
   },
   {
     "name": "청가",
-    "turn_count": 159,
-    "meeting_count": 159,
+    "turn_count": 160,
+    "meeting_count": 160,
     "roles": [
       "위원",
       "의원"
@@ -6091,14 +6092,14 @@
   },
   {
     "name": "최익수",
-    "turn_count": 708,
-    "meeting_count": 19,
+    "turn_count": 771,
+    "meeting_count": 20,
     "roles": [
       "위원",
       "의원"
     ],
     "first_date": "2026-07-03",
-    "last_date": "2026-12-07"
+    "last_date": "2026-12-10"
   },
   {
     "name": "최재호",
@@ -6150,8 +6151,8 @@
   },
   {
     "name": "최진아",
-    "turn_count": 779,
-    "meeting_count": 21,
+    "turn_count": 857,
+    "meeting_count": 22,
     "roles": [
       "위원",
       "의원"
@@ -6171,8 +6172,8 @@
   },
   {
     "name": "출석",
-    "turn_count": 968,
-    "meeting_count": 968,
+    "turn_count": 970,
+    "meeting_count": 970,
     "roles": [
       "위원",
       "의원"
